@@ -34,14 +34,21 @@ st.markdown(
         padding-bottom: 2rem;
     }
     h1, h2, h3 {
-        color: #0F2942;
+        color: #0F2942 !important;
         font-weight: 600;
     }
     div[data-testid="stMetric"] {
         background-color: #F8FAFC;
-        border: 1px solid #E2E8F0;
+        border: 1px solid #CBD5E1;
         border-radius: 8px;
         padding: 12px 16px;
+    }
+    div[data-testid="stMetricLabel"] p {
+        color: #475569 !important;
+        font-weight: 600;
+    }
+    div[data-testid="stMetricValue"] {
+        color: #0F2942 !important;
     }
     </style>
     """,
