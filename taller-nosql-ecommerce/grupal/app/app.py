@@ -34,12 +34,13 @@ st.markdown(
         padding-bottom: 2rem;
     }
     h1, h2, h3 {
-        color: #0F2942 !important;
+        color: #1B263B !important;
         font-weight: 600;
     }
     div[data-testid="stMetric"] {
         background-color: #F8FAFC;
         border: 1px solid #CBD5E1;
+        border-top: 3px solid #1B263B;
         border-radius: 8px;
         padding: 12px 16px;
     }
@@ -48,7 +49,17 @@ st.markdown(
         font-weight: 600;
     }
     div[data-testid="stMetricValue"] {
-        color: #0F2942 !important;
+        color: #1B263B !important;
+    }
+    .stButton > button {
+        background-color: #1B263B !important;
+        color: #FFFFFF !important;
+        border: none !important;
+        border-radius: 6px !important;
+    }
+    .stButton > button:hover {
+        background-color: #2D3E5E !important;
+        color: #FFFFFF !important;
     }
     </style>
     """,
