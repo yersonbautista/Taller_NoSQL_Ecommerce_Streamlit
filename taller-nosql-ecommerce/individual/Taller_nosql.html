@@ -8903,6 +8903,18 @@ streamlit<span class="w"> </span>run<span class="w"> </span>app.py
 </div>
 </div>
 
+
+<div class="analysis-box" style="border-left-color: #2563EB; background: #EFF6FF;">
+  <h2>🗂️ Estructura del Informe por Bloques</h2>
+  <ul>
+    <li><strong>Bloque 1 · Introducción y Conexión a MongoDB Atlas:</strong> Configuración de <code>pymongo</code> sobre <code>ecommerce_taller.ordenes</code> y verificación de conectividad.</li>
+    <li><strong>Bloque 2 · Consultas NoSQL y Extracción:</strong> Filtros con operadores lógicos (<code>$gt</code>, <code>$in</code>), proyecciones y pipelines de agregación (<code>$match</code>, <code>$group</code>) convertidos a <code>pandas.DataFrame</code>.</li>
+    <li><strong>Bloque 3 · Análisis Exploratorio (EDA) y Limpieza:</strong> Inspección de nulos, histogramas de <code>total_orden</code> y <code>tiempo_entrega_dias</code>, y matriz de correlación.</li>
+    <li><strong>Bloque 4 · Modelado Supervisado Comparativo:</strong> Entrenamiento y evaluación de <em>Random Forest</em>, <em>Logistic Regression</em> y <em>Gradient Boosting</em> para predecir <code>estado</code>.</li>
+    <li><strong>Bloque 5 · Despliegue y Conclusiones:</strong> Serialización en <code>modelo_taller.joblib</code>, generación de la app en Streamlit con <code>predict_proba</code> y síntesis de resultados.</li>
+  </ul>
+</div>
+
 <div class="analysis-box emerald">
   <h2>💡 Análisis de Resultados y Conclusiones</h2>
   <ul>
