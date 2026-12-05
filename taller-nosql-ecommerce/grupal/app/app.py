@@ -293,7 +293,6 @@ df_analisis["Segmento"] = df_analisis["Cluster"].map(etiquetas_negocio)
 # ==============================================================================
 # ENCABEZADO EJECUTIVO Y BARRA LATERAL INFORMATIVA
 # ==============================================================================
-st.title("📊 Sistema de Soporte a la Toma de Decisiones (DSS)")
 st.markdown(
     "**Plataforma de Analítica No Supervisada para E-Commerce** · "
     "Conectada en tiempo real a **MongoDB Atlas** (`ecommerce_taller.ordenes`)."
